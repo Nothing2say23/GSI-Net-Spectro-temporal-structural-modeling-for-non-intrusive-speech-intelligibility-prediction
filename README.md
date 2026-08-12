@@ -476,8 +476,6 @@ If you find this repository useful in your research, please cite our work:
 **Bofan Pan, Weiqing Huang, Siye Wang, Guangxuan Bai, Shuai Wang, and Min Li,  
 “Spectro-temporal Structural Modeling for Non-intrusive Speech Intelligibility Prediction under Adverse Conditions.”**
 
-The complete BibTeX entry will be updated after publication.
-
 ---
 
 # License
